@@ -10,5 +10,5 @@ tell it to "dump the plan".
 Then start over with a fresh context:
 ```
 /n-sect-plan
-/tmp/the-plan-file-that-got-dumped-from-your-previous-session.md
+the-plan-file-that-got-dumped-from-your-previous-session.md
 ```
