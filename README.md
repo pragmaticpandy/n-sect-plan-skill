@@ -1,4 +1,8 @@
-Read `SKILL.md` to see how this works.
+Read `n-sect-plan/SKILL.md` to see how this works.
+
+The `n-sect-plan/` directory is the skill payload. Symlink that directory into
+agent skill directories so agents see only `SKILL.md` and bundled resources,
+not the repo-level README or license.
 
 I will give one tip on usage:
 
