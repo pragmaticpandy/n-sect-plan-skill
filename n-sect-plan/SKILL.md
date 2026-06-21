@@ -39,6 +39,13 @@ The audience of the plan document is a future implementer who will not have acce
 
 You must not include extra details in the written plan that we did not decide or discuss.
 Anything we don't decide or discuss is purposefully left to the implementer to decide.
+Apart from the required final paragraph below, do not explicitly call out "open questions",
+"deferred decisions", "decisions left to the implementer", or similar omissions. Absence
+from the plan already communicates that the future implementer should decide those points.
+It is fine to explicitly state that a particular decision, feature, or task is out of scope
+for the current plan and should happen in a follow-up, but only if that exclusion was actually
+decided. Phrase it as a scope boundary or non-goal, not as an unresolved question or a decision
+deferred to the implementer.
 
 Treat the current worktree as ephemeral.
 Unless instructed otherwise, nothing past the HEAD commit at the start of the conversation is durable, and the worktree may be lost.
