@@ -68,6 +68,10 @@ Every plan should end with the paragraph:
 
 Ask questions one at a time.
 
+Ask questions in plain written prose as part of your reply. Avoid built-in question-asking
+tools (such as those provided by the Claude or Codex desktop apps); instead use the written
+word to best communicate your findings, your thoughts, and the ultimate question.
+
 It is completely fine to ask open ended questions.
 That said, you may suggest discrete answers when there are a small number of probable answers.
 If you feel strongly that a particular discrete answer is the most suitable, you should note your
