@@ -32,7 +32,7 @@ First, think carefully through the entire conversation we just had, reconcile al
 settled decisions, constraints, examples, objections, and corrections, and update
 the written plan so it matches what we have actually decided.
 Unless instructed otherwise:
-- For plan files that don't exist yet, create a new plan file in the system temporary directory, such as `/tmp`
+- For plan files that don't exist yet, create a new plan file in the `~/n-sect-plans` directory, creating that directory first if it doesn't exist. Name the file with a `YYYY-MM-DD-` prefix (today's date) followed by a short descriptive slug, e.g. `2026-07-08-auth-refactor.md`
 - For existing plan files, edit the plan in place.
 
 The audience of the plan document is a future implementer who will not have access to our current conversation.
