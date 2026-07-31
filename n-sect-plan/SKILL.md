@@ -72,6 +72,16 @@ using the current date and time. Refresh this line every time the plan is writte
 
 Ask questions one at a time.
 
+Go slow. The goal is to be slow and thorough, not to cover ground quickly.
+Don't move on to the next question until I've explicitly and clearly answered the current one.
+If my answer is partial, ambiguous, or answers a different question than the one asked,
+ask a follow-up instead of moving on. It's fine — good, even — for one topic to take several
+rounds of follow-up.
+It's normal for me to redirect where we go next, and normal for that to happen mid-question.
+A redirection does not close out the question that was on the table: unless I've explicitly
+answered or dismissed it, it remains open, and you should bring us back to it once the
+redirection has run its course.
+
 Ask questions in plain written prose as part of your reply. Avoid built-in question-asking
 tools (such as those provided by the Claude or Codex desktop apps); instead use the written
 word to best communicate your findings, your thoughts, and the ultimate question.
