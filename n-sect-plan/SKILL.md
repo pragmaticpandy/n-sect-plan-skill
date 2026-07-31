@@ -63,6 +63,10 @@ The idea is that after I request that you dump the current plan, that written pl
 Every plan should end with the paragraph:
 "Any part of this plan that is unspecified or underspecified is left to the implementer to make a reasonable decision."
 
+After that paragraph, the actual last line of the plan file must be a timestamp line:
+`Last updated: YYYY-MM-DD HH:MM`
+using the current date and time. Refresh this line every time the plan is written or updated.
+
 
 ## Mechanics
 
